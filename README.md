@@ -1,38 +1,20 @@
-
-# Web Development Lab 3 – Responsive Portfolio Website
+# Lab 3 – Responsive Portfolio Website (Flexbox, Grid & Animations)
 
 ## Description
-This project is a personal portfolio website created using HTML and CSS. It includes a responsive layout with Flexbox, CSS Grid, animations, and hover effects.
+An upgraded version of my Lab 2 portfolio. It uses **Flexbox** (header, hero, form) and **CSS Grid** (skills and project cards),
+relative units (`rem`, `%`), hover effects, transitions and keyframe animations (colour-changing "Full Stack Developer" text and a hero fade-in).
 
-## Website Sections
-- Header and Navigation Bar
-- Hero Section
-- About Me
-- Skills
-- Projects
-- Contact Form
-- Footer
+## Sections
+Header, Hero, About, Skills, Projects, Contact, Footer.
 
-## Technologies Used
-- HTML5
-- CSS3
-- Flexbox
-- CSS Grid
-- Media Queries
+## Steps to view responsive behaviour
+1. Open `index.html` in Chrome.
+2. Press **F12** and click the **device toolbar** icon (phone/tablet).
+3. Resize the screen to check each breakpoint:
+   - **Desktop** (above 1024px): 3-column grids, text left, image right.
+   - **Tablet** (**1024px**): project cards in 2 columns.
+   - **Mobile** (**768px**): text above image, all grids in 1 column.
+   - **Small phone** (**480px**): smaller fonts and spacing.
 
-## Responsive Design
-The website is designed to work on desktop, tablet, and mobile screens.
-
-Breakpoints used:
-- Tablet: 768px
-- Mobile: 480px
-
-## How to Run
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` using Live Server.
-4. Resize the browser or use Developer Tools to test responsive layouts.
-
-## Author
-Saksham singh
-B.Tech – Computer Science and Engineering
+## Files
+`index.html`, `style.css`, `images/profile.svg`, `README.md`
